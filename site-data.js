@@ -174,7 +174,7 @@ window.SITE_DATA = {
         "name": "Unreal Engine",
         "image": "",
         "model": "assets/models/unreal-engine-logo.glb",
-        "hidden": true,
+        "hidden": false,
         "size": 170
       },
       {
@@ -182,7 +182,7 @@ window.SITE_DATA = {
         "name": "Unity",
         "image": "",
         "model": "assets/models/unity-3d-logo.glb",
-        "hidden": true,
+        "hidden": false,
         "size": 180
       },
       {
@@ -190,7 +190,7 @@ window.SITE_DATA = {
         "name": "C++",
         "image": "",
         "model": "assets/models/e3a5d3e564a64fb0ab39665f44632520.glb",
-        "hidden": true,
+        "hidden": false,
         "size": 150
       },
       {
@@ -198,7 +198,7 @@ window.SITE_DATA = {
         "name": "Python",
         "image": "",
         "model": "assets/models/python-logo.glb",
-        "hidden": true,
+        "hidden": false,
         "size": 165
       },
       {
@@ -206,7 +206,7 @@ window.SITE_DATA = {
         "name": "C#",
         "image": "",
         "model": "assets/models/c.glb",
-        "hidden": true,
+        "hidden": false,
         "size": 150
       }
     ]
