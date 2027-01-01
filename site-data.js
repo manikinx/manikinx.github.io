@@ -173,8 +173,8 @@ window.SITE_DATA = {
         "key": "unreal",
         "name": "Unreal Engine",
         "image": "",
-        "model": "assets/models/unreal-engine-logo.glb",
-        "hidden": false,
+        "model": "",
+        "hidden": true,
         "size": 170
       },
       {
