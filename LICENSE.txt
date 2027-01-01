@@ -1,0 +1,13 @@
+Copyright (c) 2026 Vaibhav Dhabarde. All rights reserved.
+
+You may view this website and its content for personal, non-commercial purposes.
+
+You may not copy, reproduce, modify, distribute, publish, sell or use any part of
+this website for any other purpose without my written permission. This includes the
+text, designs, code, images, 3D models, environments, plugins and documentation shown
+on this website.
+
+Some tools and libraries used on this site (for example three.js) belong to their own
+authors and are used under their own licences.
+
+For permission requests, contact me through the details on the website.
