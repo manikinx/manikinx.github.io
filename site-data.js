@@ -181,7 +181,7 @@ window.SITE_DATA = {
         "key": "unity",
         "name": "Unity",
         "image": "",
-        "model": "assets/models/unity-logo.glb",
+        "model": "",
         "hidden": false,
         "size": 180
       },
