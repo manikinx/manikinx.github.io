@@ -167,7 +167,7 @@ window.SITE_DATA = {
   },
   "photo": "assets/images/whatsapp-image-2026-12-20-at-14-40-55.jpeg",
   "hero3d": {
-    "gamepad": "",
+    "gamepad": "assets/models/xbox-elite-controller.glb",
     "badges": [
       {
         "key": "unreal",
